@@ -1,0 +1,8 @@
+HH01,Gao,50,20,D,1
+HH02,Sua,5,100,A,2
+HH03,Duong,25,60,C,1
+HH04,Bot mi,15,40,B,2
+HH05,Dau an,8,80,B,2
+HH06,Nuoc ngot,12,30,B,1
+HH07,Mi tom,3,200,A,3
+HH08,Cafe,6,120,A,2
